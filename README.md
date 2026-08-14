@@ -40,7 +40,7 @@ citations, streaming responses, voice input/output, and a premium glassmorphic U
 
 ## 🏗️ Architecture
 
-```mermaid
+```
 flowchart TD
     A[User uploads PDF/CSV/TXT/Image] --> B[backend/loader.py<br/>Extract text + metadata]
     B -->|no text layer| B2[backend/ocr.py<br/>Tesseract OCR fallback]
